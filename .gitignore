@@ -8,3 +8,6 @@ xcuserdata/
 # Build output
 DerivedData/
 build/
+
+# CineTrack coursework is its own repo (github.com/mnzralee/CineTrack-SwiftUI)
+CourseWork/CineTrack-SwiftUI/
